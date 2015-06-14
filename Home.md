@@ -8,4 +8,4 @@ First, download the latest release from [here](https://github.com/QuarkTheAwesom
 *Note: If you get errors regarding the system not being able to find "MinecraftClient", you probably didn't put the DLL with the same name in the correct place. If all else fails, you can add a reference through the IDE.*
 
 ## Get Coding!
-I'll add some links when I finish writing them.
+**[AMCSAPI Basics](https://github.com/QuarkTheAwesome/AMCSAPI/wiki/AMCSAPI-Basics)** - Getting a simple chat connection running

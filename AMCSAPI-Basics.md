@@ -2,7 +2,7 @@
 So, you've got your references set up and you want to get coding. Here's where to start.
 
 ### TL;DR (compressed for veteran programmers)
-If you don't get most of this, that's fine. Just skip this bit.
+If you don't get most of this, that's fine. Just skip this bit.  
 Define a WithEvents instance of AMCSAPI.Server with the server IP/Host and port as the two arguments. Call authenticate on your instance with the account username and password, before calling startChatConnection (I recommend you do this on another thread). Once a connection is made, the event chatMessageReceived will be called every time a message is received with an argument package containing the raw message and a stripped-down version. Most of this is in the XML docs, so it should make sense if you just start.
 
 Okay, on with the long and understandable version!

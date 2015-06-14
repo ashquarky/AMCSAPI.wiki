@@ -18,7 +18,7 @@ Public Class MyRandomMinecraftProject
 This will create a Server called mc with the IP localhost on port 25565. So, what can we do with our new instance?
 
 ### Connecting to an actual server (chat)
-```
+```vb.net
 Private Sub ConnectButton_Click(sender As System.Object, e As System.EventArgs) Handles ConnectButton.Click
     mc.authenticate("username/email", "password")
     mc.startChatConnection()

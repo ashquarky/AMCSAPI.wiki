@@ -24,8 +24,8 @@ Private Sub ConnectButton_Click(sender As System.Object, e As System.EventArgs) 
     mc.startChatConnection()
 End Sub
 ```
-The above snippet will do 2 things:
-1. Give AMCSAPI Minecraft account details (this only stores them. AMCSAPI won't authenticate until it's required.)
+The above snippet will do 2 things:  
+1. Give AMCSAPI Minecraft account details (this only stores them. AMCSAPI won't authenticate until it's required.)  
 2. Connect to the server and start receiving chat.
 
 Okay, so you've got a connection up and running, the player has joined the server, and all seems to be going well. So how do you actually receive a message?

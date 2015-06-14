@@ -1,4 +1,4 @@
-# Welcome to the AMCSAPI wiki!
+Welcome to the AMCSAPI wiki!
 
 ## What is AMCSAPI?
 AMCSAPI (**A**sh's **M**ine**c**raft **S**erver **API**) is a .NET class library for quickly and easily interfacing with Minecraft servers in various different ways. Right now, it only supports sending and receiving chat, but will soon support everything from stat querying to player tracking.

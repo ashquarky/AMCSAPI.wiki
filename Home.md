@@ -8,4 +8,5 @@ First, download the latest release from [here](https://github.com/QuarkTheAwesom
 
 ## Get Coding!
 **[Chat I/O](https://github.com/QuarkTheAwesome/AMCSAPI/wiki/Chat-IO)** - Getting a simple chat connection running
+
 **[Server List Ping](https://github.com/QuarkTheAwesome/AMCSAPI/wiki/Server-List-Ping)** - Finding the server list info of a server

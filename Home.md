@@ -7,4 +7,4 @@ AMCSAPI (**A**sh's **M**ine**c**raft **S**erver **API**) is a .NET class library
 First, download the latest release from [here](https://github.com/QuarkTheAwesome/AMCSAPI/releases). Simply make a reference to AMCSAPI through your IDE and you're good to go.
 
 ## Get Coding!
-**[AMCSAPI Basics](https://github.com/QuarkTheAwesome/AMCSAPI/wiki/AMCSAPI-Basics)** - Getting a simple chat connection running
+**[Chat I/O](https://github.com/QuarkTheAwesome/AMCSAPI/wiki/Chat-IO)** - Getting a simple chat connection running

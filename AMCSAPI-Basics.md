@@ -1,11 +1,5 @@
 ## Getting Started
-So, you've got your references set up and you want to get coding. Here's where to start.
-
-### TL;DR (compressed for veteran programmers)
-If you don't get most of this, that's fine. Just skip this bit.  
-Define a WithEvents instance of AMCSAPI.Server with the server IP/Host and port as the two arguments. Call authenticate on your instance with the account username and password, before calling startChatConnection (I recommend you do this on another thread). Once a connection is made, the event chatMessageReceived will be called every time a message is received with an argument package containing the raw message and a stripped-down version. Most of this is in the XML docs, so it should make sense if you just start.
-
-Okay, on with the long and understandable version!
+So, you've got your references set up and you want to get coding. Well done! Here's where to start.
 
 ### The Server class
 The `Server` class is the central class of AMCSAPI, and everything you do with this API revolves around it. Each instance represents a single Minecraft server. To get started, first we have to declare one.
@@ -15,7 +9,7 @@ Imports AMCSAPI
 Public Class MyRandomMinecraftProject
     Dim WithEvents mc As New Server("localhost", 25565)
 ```
-This will create a Server called mc with the IP localhost on port 25565. So, what can we do with our new instance?
+This will create a Server class called mc with the IP localhost on port 25565. So, what can we do with our new instance?
 
 ### Connecting to an actual server (chat)
 ```vb.net
@@ -40,7 +34,7 @@ And there you have it! You're now receiving chat messages without hardcoding a s
 ```vb.net
 mc.sendChatMessage("Your text here")
 ```
-Easy-peasy! Just a few more methods you need to know:
+Easy-peasy! Just one more method you need to know:
 ```vb.net
 mc.stopChatConnection() ''Close a chat connection.
 ```

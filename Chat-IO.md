@@ -34,7 +34,7 @@ And there you have it! You're now receiving chat messages without hardcoding a s
 ```vb.net
 mc.sendChatMessage("Your text here")
 ```
-Easy-peasy! Just one more method you need to know:
-```vb.net
-mc.stopChatConnection() ''Close a chat connection.
-```
+Oh, and to stop your chat connection just run `stopChatConnection()`.
+
+### Where to next?
+Try reading through [this](https://github.com/QuarkTheAwesome/AMCSAPI/wiki/Server-List-Ping) article on getting the server list info.

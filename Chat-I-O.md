@@ -1,4 +1,4 @@
-## Getting Started
+## Getting Started - Chat I/O
 So, you've got your references set up and you want to get coding. Well done! Here's where to start.
 
 ### The Server class

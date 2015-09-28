@@ -15,7 +15,7 @@ serverInfo = mc.getServerInfo() ''This takes a while!
 And that's it! You now have a ServerInformation class just waiting for you to get the info out of it.
 
 ### Extracting the data
-The ServerInformation class is similar to an EventArgs-type class as in that it contains a bunch of variables and not much else. Since you probably know how variables work by now, I'll just list them off:
+The ServerInformation class contains a bunch of variables and not much else. As you probably know, you can access variables like `serverInfo.serverVersion`. Here's a list of all of them:
 * **serverVersionName** *(String)* - The version as given by the server. Generally something like Spigot 1.7 or Sponge 1.8.
 * **serverVersion** *(String)* - The actual version of the server. In most cases, this is incorrect. Refer to the XML docs for more info.
 * **protocolVersion** *(Integer)* - The protocol number of the server. See [here](http://wiki.vg/Protocol_version_numbers) for a list of which one refers to which version.
